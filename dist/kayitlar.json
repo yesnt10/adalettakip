@@ -6136,5 +6136,192 @@
     "baslik": "(ERKEK)Sözleşmeli İNFAZ VE KORUMA MEMURU",
     "kaynak": "http://bakirkoy.adalet.gov.tr/erkek-sozlesmeli-infaz-ve-koruma-memuru",
     "telegram": "https://t.me/adaletbakanligilanlari/3953"
+  },
+  {
+    "il": "İzmir",
+    "adliye": "İzmir",
+    "kadro": "Cezaevi kâtibi",
+    "kontenjan": 11,
+    "tarih": "2026-11-30",
+    "durum": "aciklandi",
+    "baslik": "İZMİR CTE SÖZLEŞMELİ PERSONEL ALIMI HASTANE SEVKLERİNE İLİŞKİN DUYURU",
+    "kaynak": "http://izmir.adalet.gov.tr/izmir-cte-sozlesmeli-personel-alimi-hastane-sevklerine-iliskin-duyuru_150530",
+    "telegram": "https://t.me/adaletbakanligilanlari/3957"
+  },
+  {
+    "il": "Konya",
+    "adliye": "Konya",
+    "kadro": "Şoför",
+    "kontenjan": null,
+    "tarih": "2026-11-30",
+    "durum": "aciklandi",
+    "baslik": "Şoför Sözlü Sınav Sonucu Ekranı",
+    "kaynak": "http://konya.adalet.gov.tr/sofor-sozlu-sinav-sonucu-ekrani",
+    "telegram": "https://t.me/adaletbakanligilanlari/3958"
+  },
+  {
+    "il": "Konya",
+    "adliye": "Konya",
+    "kadro": "Kadro belirtilmedi",
+    "kontenjan": null,
+    "tarih": "2026-11-30",
+    "durum": "aciklandi",
+    "baslik": "Kadın İKM Öncelikli Sözlü Sınav Sonucu Ekranı",
+    "kaynak": "http://konya.adalet.gov.tr/kadin-ikm-oncelikli-sozlu-sinav-sonucu-ekrani",
+    "telegram": "https://t.me/adaletbakanligilanlari/3958"
+  },
+  {
+    "il": "Konya",
+    "adliye": "Konya",
+    "kadro": "Kadro belirtilmedi",
+    "kontenjan": null,
+    "tarih": "2026-11-30",
+    "durum": "aciklandi",
+    "baslik": "Kadın İKM Genel Sözlü Sınav Sonucu Ekranı",
+    "kaynak": "http://konya.adalet.gov.tr/kadin-ikm-genel-sozlu-sinav-sonucu-ekrani",
+    "telegram": "https://t.me/adaletbakanligilanlari/3958"
+  },
+  {
+    "il": "Konya",
+    "adliye": "Konya",
+    "kadro": "Hemşire",
+    "kontenjan": 13,
+    "tarih": "2026-11-30",
+    "durum": "aciklandi",
+    "baslik": "Hemşire Sözlü Sınav Sonucu Ekranı",
+    "kaynak": "http://konya.adalet.gov.tr/hemsire-sozlu-sinav-sonucu-ekrani",
+    "telegram": "https://t.me/adaletbakanligilanlari/3958"
+  },
+  {
+    "il": "Konya",
+    "adliye": "Konya",
+    "kadro": "Kadro belirtilmedi",
+    "kontenjan": null,
+    "tarih": "2026-11-30",
+    "durum": "aciklandi",
+    "baslik": "Erkek İKM Öncelikli Sözlü Sınav Sonucu Ekranı",
+    "kaynak": "http://konya.adalet.gov.tr/erkek-ikm-oncelikli-sozlu-sinav-sonucu-ekrani",
+    "telegram": "https://t.me/adaletbakanligilanlari/3958"
+  },
+  {
+    "il": "Konya",
+    "adliye": "Konya",
+    "kadro": "Kadro belirtilmedi",
+    "kontenjan": null,
+    "tarih": "2026-11-30",
+    "durum": "aciklandi",
+    "baslik": "Erkek İKM Genel Sözlü Sınav Sonucu Ekranı",
+    "kaynak": "http://konya.adalet.gov.tr/erkek-ikm-genel-sozlu-sinav-sonucu-ekrani",
+    "telegram": "https://t.me/adaletbakanligilanlari/3958"
+  },
+  {
+    "il": "Konya",
+    "adliye": "Konya",
+    "kadro": "Kadro belirtilmedi",
+    "kontenjan": null,
+    "tarih": "2026-11-30",
+    "durum": "aciklandi",
+    "baslik": "Elektrik Teknisyeni Sözlü Sınav Sonucu Ekranı",
+    "kaynak": "http://konya.adalet.gov.tr/elektrik-teknisyeni-sozlu-sinav-sonucu-ekrani",
+    "telegram": "https://t.me/adaletbakanligilanlari/3958"
+  },
+  {
+    "il": "Konya",
+    "adliye": "Konya",
+    "kadro": "Cezaevi kâtibi",
+    "kontenjan": 16,
+    "tarih": "2026-11-30",
+    "durum": "aciklandi",
+    "baslik": "Cezaevi Katip Öncelikli Sözlü Sınav Sonucu Ekranı",
+    "kaynak": "http://konya.adalet.gov.tr/cezaevi-katip-oncelikli-sozlu-sinav-sonucu-ekrani",
+    "telegram": "https://t.me/adaletbakanligilanlari/3958"
+  },
+  {
+    "il": "Konya",
+    "adliye": "Konya",
+    "kadro": "Cezaevi kâtibi",
+    "kontenjan": 16,
+    "tarih": "2026-11-30",
+    "durum": "aciklandi",
+    "baslik": "Cezaevi Katip Genel Sözlü Sınav Sonucu Ekranı",
+    "kaynak": "http://konya.adalet.gov.tr/cezaevi-katip-genel-sozlu-sinav-sonucu-ekrani",
+    "telegram": "https://t.me/adaletbakanligilanlari/3958"
+  },
+  {
+    "il": "Konya",
+    "adliye": "Konya",
+    "kadro": "Aşçı",
+    "kontenjan": null,
+    "tarih": "2026-11-30",
+    "durum": "aciklandi",
+    "baslik": "Aşçı Sözlü Sınav Sonucu Ekranı",
+    "kaynak": "http://konya.adalet.gov.tr/asci-sozlu-sinav-sonucu-ekrani",
+    "telegram": "https://t.me/adaletbakanligilanlari/3958"
+  },
+  {
+    "il": "Konya",
+    "adliye": "Konya",
+    "kadro": "Cezaevi kâtibi",
+    "kontenjan": 16,
+    "tarih": "2026-11-30",
+    "durum": "aciklandi",
+    "baslik": "Adalet Bakanlığı Ceza ve Tevkifevleri Genel Müdürlüğü Sözlü Sınav Sonuçları",
+    "kaynak": "http://konya.adalet.gov.tr/adalet-bakanligi-ceza-ve-tevkifevleri-genel-mudurlugu-sozlu-sinav-sonuclari_150581",
+    "telegram": "https://t.me/adaletbakanligilanlari/3959"
+  },
+  {
+    "il": "Konya",
+    "adliye": "Konya",
+    "kadro": "Hemşire",
+    "kontenjan": 13,
+    "tarih": "2026-11-30",
+    "durum": "aciklandi",
+    "baslik": "Adalet Bakanlığı Ceza ve Tevkifevleri Genel Müdürlüğü Sözlü Sınav Sonuçları",
+    "kaynak": "http://konya.adalet.gov.tr/adalet-bakanligi-ceza-ve-tevkifevleri-genel-mudurlugu-sozlu-sinav-sonuclari_150581",
+    "telegram": "https://t.me/adaletbakanligilanlari/3959"
+  },
+  {
+    "il": "Aydın",
+    "adliye": "Aydın",
+    "kadro": "Şoför",
+    "kontenjan": null,
+    "tarih": "2026-12-01",
+    "durum": "aciklandi",
+    "baslik": "2026 Yılı Sözleşmeli İnfaz ve Koruma Memurluğu(Kadın, Erkek), Sözleşmeli Büro Personeli (Ceza İnfaz Kurumu Kâtibi), Sözleşmeli Hemşire ve Sözleşmeli Destek Personeli (Şoför) Sözlü Sınav Sonuçları",
+    "kaynak": "http://aydin.adalet.gov.tr/2026-yili-sozlesmeli-infaz-ve-koruma-memurlugu-kadin-erkek-sozlesmeli-buro-personeli-ceza-infaz",
+    "telegram": "https://t.me/adaletbakanligilanlari/3960"
+  },
+  {
+    "il": "Aydın",
+    "adliye": "Aydın",
+    "kadro": "Hemşire",
+    "kontenjan": 2,
+    "tarih": "2026-12-01",
+    "durum": "aciklandi",
+    "baslik": "2026 Yılı Sözleşmeli İnfaz ve Koruma Memurluğu(Kadın, Erkek), Sözleşmeli Büro Personeli (Ceza İnfaz Kurumu Kâtibi), Sözleşmeli Hemşire ve Sözleşmeli Destek Personeli (Şoför) Sözlü Sınav Sonuçları",
+    "kaynak": "http://aydin.adalet.gov.tr/2026-yili-sozlesmeli-infaz-ve-koruma-memurlugu-kadin-erkek-sozlesmeli-buro-personeli-ceza-infaz",
+    "telegram": "https://t.me/adaletbakanligilanlari/3960"
+  },
+  {
+    "il": "Aydın",
+    "adliye": "Aydın",
+    "kadro": "Cezaevi kâtibi",
+    "kontenjan": 15,
+    "tarih": "2026-12-01",
+    "durum": "aciklandi",
+    "baslik": "2026 Yılı Sözleşmeli İnfaz ve Koruma Memurluğu(Kadın, Erkek), Sözleşmeli Büro Personeli (Ceza İnfaz Kurumu Kâtibi), Sözleşmeli Hemşire ve Sözleşmeli Destek Personeli (Şoför) Sözlü Sınav Sonuçları",
+    "kaynak": "http://aydin.adalet.gov.tr/2026-yili-sozlesmeli-infaz-ve-koruma-memurlugu-kadin-erkek-sozlesmeli-buro-personeli-ceza-infaz",
+    "telegram": "https://t.me/adaletbakanligilanlari/3960"
+  },
+  {
+    "il": "Aydın",
+    "adliye": "Aydın",
+    "kadro": "İnfaz ve koruma memuru",
+    "kontenjan": null,
+    "tarih": "2026-12-01",
+    "durum": "aciklandi",
+    "baslik": "2026 Yılı Sözleşmeli İnfaz ve Koruma Memurluğu(Kadın, Erkek), Sözleşmeli Büro Personeli (Ceza İnfaz Kurumu Kâtibi), Sözleşmeli Hemşire ve Sözleşmeli Destek Personeli (Şoför) Sözlü Sınav Sonuçları",
+    "kaynak": "http://aydin.adalet.gov.tr/2026-yili-sozlesmeli-infaz-ve-koruma-memurlugu-kadin-erkek-sozlesmeli-buro-personeli-ceza-infaz",
+    "telegram": "https://t.me/adaletbakanligilanlari/3960"
   }
 ]
