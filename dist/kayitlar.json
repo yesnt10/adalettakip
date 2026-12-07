@@ -8391,5 +8391,49 @@
     "baslik": "Sözleşmeli Mübaşir Sözlü Sınav Sonuçlarına İlişkin Duyuru",
     "kaynak": "http://cerkezkoy.adalet.gov.tr/sozlesmeli-mubasir-sozlu-sinav-sonu%C3%A7larina-ili%C5%9Fkin-duyuru",
     "telegram": "https://t.me/adaletbakanligilanlari/4034"
+  },
+  {
+    "il": "Kars",
+    "adliye": "Kars",
+    "kadro": "Zabıt kâtibi",
+    "kontenjan": 15,
+    "tarih": "2026-12-07",
+    "durum": "aciklandi",
+    "baslik": "Sözleşmeli Zabıt Kâtibi-Mübaşir-Hizmetli-Aşçı Sözlü Sınavında Başarılı Olan Adaylardan İstenilen Belgeler",
+    "kaynak": "http://kars.adalet.gov.tr/sozlesmeli-zabit-k-tibi-mubasir-hizmetli-asci-sozlu-sinavinda-basarili-olan-adaylardan-istenilen-bel",
+    "telegram": "https://t.me/adaletbakanligilanlari/4035"
+  },
+  {
+    "il": "Kars",
+    "adliye": "Kars",
+    "kadro": "Mübaşir",
+    "kontenjan": 11,
+    "tarih": "2026-12-07",
+    "durum": "aciklandi",
+    "baslik": "Sözleşmeli Zabıt Kâtibi-Mübaşir-Hizmetli-Aşçı Sözlü Sınavında Başarılı Olan Adaylardan İstenilen Belgeler",
+    "kaynak": "http://kars.adalet.gov.tr/sozlesmeli-zabit-k-tibi-mubasir-hizmetli-asci-sozlu-sinavinda-basarili-olan-adaylardan-istenilen-bel",
+    "telegram": "https://t.me/adaletbakanligilanlari/4035"
+  },
+  {
+    "il": "Kars",
+    "adliye": "Kars",
+    "kadro": "Aşçı",
+    "kontenjan": null,
+    "tarih": "2026-12-07",
+    "durum": "aciklandi",
+    "baslik": "Sözleşmeli Zabıt Kâtibi-Mübaşir-Hizmetli-Aşçı Sözlü Sınavında Başarılı Olan Adaylardan İstenilen Belgeler",
+    "kaynak": "http://kars.adalet.gov.tr/sozlesmeli-zabit-k-tibi-mubasir-hizmetli-asci-sozlu-sinavinda-basarili-olan-adaylardan-istenilen-bel",
+    "telegram": "https://t.me/adaletbakanligilanlari/4035"
+  },
+  {
+    "il": "Kars",
+    "adliye": "Kars",
+    "kadro": "Hizmetli",
+    "kontenjan": 2,
+    "tarih": "2026-12-07",
+    "durum": "aciklandi",
+    "baslik": "Sözleşmeli Zabıt Kâtibi-Mübaşir-Hizmetli-Aşçı Sözlü Sınavında Başarılı Olan Adaylardan İstenilen Belgeler",
+    "kaynak": "http://kars.adalet.gov.tr/sozlesmeli-zabit-k-tibi-mubasir-hizmetli-asci-sozlu-sinavinda-basarili-olan-adaylardan-istenilen-bel",
+    "telegram": "https://t.me/adaletbakanligilanlari/4035"
   }
 ]
