@@ -13110,5 +13110,115 @@
     "baslik": "İZMİR ADLİYESİ SÖZLEŞMELİ İCRA KATİPLİĞİ SÖZLÜ SINAV NİHAİ BAŞARI SONUÇLARI",
     "kaynak": "http://izmir.adalet.gov.tr/izmir-adliyesi-sozlesmeli-icra-katipligi-sozlu-sinav-nihai-basari-sonuclari",
     "telegram": "https://t.me/adaletbakanligilanlari/4241"
+  },
+  {
+    "il": "İstanbul",
+    "adliye": "İstanbul Anadolu",
+    "kadro": "İcra kâtibi",
+    "kontenjan": 191,
+    "tarih": "2026-12-15",
+    "durum": "aciklandi",
+    "baslik": "Sözleşmeli İcra Kâtibi Alımı Nihai Sonuçları",
+    "kaynak": "http://istanbulanadolu.adalet.gov.tr/sozlesmeli-icra-k-tibi-alimi-nihai-sonuclari",
+    "telegram": "https://t.me/adaletbakanligilanlari/4242"
+  },
+  {
+    "il": "İstanbul",
+    "adliye": "İstanbul",
+    "kadro": "İcra kâtibi",
+    "kontenjan": 200,
+    "tarih": "2026-12-15",
+    "durum": "aciklandi",
+    "baslik": "Sözleşmeli İcra Katipliği Sözlü Sınavına İlişkin Duyuru",
+    "kaynak": "http://istanbul.adalet.gov.tr/sozlesmeli-icra-katipligi-sozlu-sinavina-iliskin-duyuru_152005",
+    "telegram": "https://t.me/adaletbakanligilanlari/4243"
+  },
+  {
+    "il": "Ankara",
+    "adliye": "Polatlı",
+    "kadro": "Zabıt kâtibi",
+    "kontenjan": 14,
+    "tarih": "2026-12-15",
+    "durum": "aciklandi",
+    "baslik": "Sözleşmeli Zabıt Kâtibi",
+    "kaynak": "http://polatli.adalet.gov.tr/sozlesmeli-zabit-k-tibi",
+    "telegram": "https://t.me/adaletbakanligilanlari/4245"
+  },
+  {
+    "il": "Ağrı",
+    "adliye": "Doğubayazıt",
+    "kadro": "Zabıt kâtibi",
+    "kontenjan": 14,
+    "tarih": "2026-12-15",
+    "durum": "aciklandi",
+    "baslik": "Sözleşmeli Zabıt Katipliği Sınav Sonuç Duyurusu",
+    "kaynak": "http://dogubayazit.adalet.gov.tr/S%C3%B6zle%C5%9Fmeli%20Zab%C4%B1t%20Katipli%C4%9Fi%20S%C4%B1nav%20Sonu%C3%A7%20Duyurusu",
+    "telegram": "https://t.me/adaletbakanligilanlari/4246"
+  },
+  {
+    "il": "Ağrı",
+    "adliye": "Doğubayazıt",
+    "kadro": "Şoför",
+    "kontenjan": null,
+    "tarih": "2026-12-15",
+    "durum": "aciklandi",
+    "baslik": "Sözleşmeli Şoför Sınav Sonuç Duyurusu",
+    "kaynak": "http://dogubayazit.adalet.gov.tr/S%C3%B6zle%C5%9Fmeli%20%C5%9Eof%C3%B6r%20S%C4%B1nav%20Sonu%C3%A7%20Duyurusu",
+    "telegram": "https://t.me/adaletbakanligilanlari/4246"
+  },
+  {
+    "il": "Ağrı",
+    "adliye": "Doğubayazıt",
+    "kadro": "Hizmetli",
+    "kontenjan": 1,
+    "tarih": "2026-12-15",
+    "durum": "aciklandi",
+    "baslik": "Sözleşmeli Destek Personeli (Hizmetli) Sınav Sonuç Duyurusu",
+    "kaynak": "http://dogubayazit.adalet.gov.tr/S%C3%B6zle%C5%9Fmeli%20Destek%20Personeli%20(Hizmetli)%20S%C4%B1nav%20Sonu%C3%A7%20Duyurusu",
+    "telegram": "https://t.me/adaletbakanligilanlari/4246"
+  },
+  {
+    "il": "Ağrı",
+    "adliye": "Doğubayazıt",
+    "kadro": "Mübaşir",
+    "kontenjan": 4,
+    "tarih": "2026-12-15",
+    "durum": "aciklandi",
+    "baslik": "Sözleşmeli Mübaşir Sınav Sonuç Duyurusu",
+    "kaynak": "http://dogubayazit.adalet.gov.tr/S%C3%B6zle%C5%9Fmeli%20M%C3%BCba%C5%9Fir%20S%C4%B1nav%20Sonu%C3%A7%20Duyurusu",
+    "telegram": "https://t.me/adaletbakanligilanlari/4246"
+  },
+  {
+    "il": "Ankara",
+    "adliye": "Polatlı",
+    "kadro": "Zabıt kâtibi",
+    "kontenjan": 14,
+    "tarih": "2026-12-15",
+    "durum": "aciklandi",
+    "baslik": "Adalet Bakanlığı Personel Genel Müdürlüğünün sınav ilanları uyarınca Adalet Komisyonu Başkanlığımızca gerçekleştirilen sözlü sınav sonuçlarına ilişkin duyuru",
+    "kaynak": "http://polatli.adalet.gov.tr/adalet-bakanligi-personel-genel-mudurlugunun-sinav-ilanlari-uyarinca-adalet-komisyonu-baskanligimizc_152036",
+    "telegram": "https://t.me/adaletbakanligilanlari/4247"
+  },
+  {
+    "il": "Ankara",
+    "adliye": "Polatlı",
+    "kadro": "Koruma ve güvenlik",
+    "kontenjan": 3,
+    "tarih": "2026-12-15",
+    "durum": "aciklandi",
+    "baslik": "Adalet Bakanlığı Personel Genel Müdürlüğünün sınav ilanları uyarınca Adalet Komisyonu Başkanlığımızca gerçekleştirilen sözlü sınav sonuçlarına ilişkin duyuru",
+    "kaynak": "http://polatli.adalet.gov.tr/adalet-bakanligi-personel-genel-mudurlugunun-sinav-ilanlari-uyarinca-adalet-komisyonu-baskanligimizc_152036",
+    "telegram": "https://t.me/adaletbakanligilanlari/4247"
+  },
+  {
+    "il": "Ankara",
+    "adliye": "Polatlı",
+    "kadro": "Hizmetli",
+    "kontenjan": 1,
+    "tarih": "2026-12-15",
+    "durum": "aciklandi",
+    "baslik": "Adalet Bakanlığı Personel Genel Müdürlüğünün sınav ilanları uyarınca Adalet Komisyonu Başkanlığımızca gerçekleştirilen sözlü sınav sonuçlarına ilişkin duyuru",
+    "kaynak": "http://polatli.adalet.gov.tr/adalet-bakanligi-personel-genel-mudurlugunun-sinav-ilanlari-uyarinca-adalet-komisyonu-baskanligimizc_152036",
+    "telegram": "https://t.me/adaletbakanligilanlari/4247"
   }
 ]
